@@ -13,6 +13,12 @@ files:
   - name: tests.py
     visible: false
     learner_created: false
+  - name: source.html
+    visible: true
+    learner_created: true
 feedback_link: https://hyperskill.org/projects/145/stages/783/implement#comment
-status: Unchecked
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Tue, 09 Sep 2025 21:23:36 UTC"
 record: -1
